@@ -11,9 +11,9 @@ export default function render(page){
     const figure=casePage.infographic;
     story.title=casePage.heading;
     story.text=casePage.newsSummary;
-    story.dateLabel='10 Nov 2026 · Updated 11 Nov 2026 · CBC: 5 Nov before / 7 Nov after two administrations';
+    story.dateLabel=casePage.dateLabel;
     story.image={url:figure.src,displayUrl:figure.src,alt:figure.alt,width:figure.width,height:figure.height,variant:'document'};
-    story.credit={label:'Approved case timeline infographic',href:casePage.slug+'.html'};
+    story.credit={label:'Case timeline infographic',href:casePage.slug+'.html'};
     story.contextLink=casePage.relatedLinks.find(item=>item.href.includes('facebook.com/permalink.php'));
   }
   return renderNews(page);
