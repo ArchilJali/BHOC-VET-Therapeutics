@@ -55,7 +55,7 @@ jobs:
             cp "$f" "${f#_site/}"
           done
 
-          for f in robots.txt sitemap.xml CNAME app.js search-data.json .nojekyll; do
+          for f in robots.txt sitemap.xml llms.txt CNAME app.js search-data.json .nojekyll; do
             cp "_site/$f" "$f"
           done
 
@@ -74,7 +74,7 @@ jobs:
           for f in _site/*.html; do
             git add -- "${f#_site/}"
           done
-          git add initiative robots.txt sitemap.xml CNAME app.js search-data.json .nojekyll assets/css assets/favicon.svg assets/bhoc-veterinary-organization-logo.svg dist
+          git add initiative robots.txt sitemap.xml llms.txt CNAME app.js search-data.json .nojekyll assets/css assets/favicon.svg assets/bhoc-veterinary-organization-logo.svg dist
           if git diff --cached --quiet; then
             echo "Generated root and dist are already synchronized."
             exit 0

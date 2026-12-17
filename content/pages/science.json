@@ -1,8 +1,8 @@
 {
   "slug": "science",
   "navLabel": "Science",
-  "title": "Vet Scientific Evidence | BHOC Veterinary",
-  "description": "Veterinary scientific evidence on transfusion, oxygen delivery, storage, compatibility and species-specific physiology relevant to BHOC and oxygen therapeutics.",
+  "title": "Veterinary Transfusion Medicine and Oxygen Delivery Evidence | BHOC",
+  "description": "Explore veterinary transfusion medicine and evidence on donor blood, oxygen delivery, storage, compatibility and species-specific physiology.",
   "schemaType": "WebPage",
   "seo": {
     "primaryKeyword": "Vet Scientific Evidence Relevant to BHOC and Oxygen Therapeutics",
@@ -30,7 +30,7 @@
     ]
   },
   "eyebrow": "BHOC Veterinary Science",
-  "heading": "Vet Scientific Evidence Relevant to BHOC and Oxygen Therapeutics.",
+  "heading": "Veterinary transfusion medicine and oxygen delivery: scientific evidence",
   "lead": "Veterinary publications can clarify transfusion practice, oxygen delivery, storage, compatibility and species-specific physiology. They provide scientific context for BHOC development, not product-specific efficacy or safety evidence.",
   "routes": [
     {
@@ -217,7 +217,7 @@
       }
     ]
   },
-  "dateModified": "2026-11-26",
+  "dateModified": "2026-12-18",
   "topicSections": [
     {
       "id": "sepsis-metabolism-research",

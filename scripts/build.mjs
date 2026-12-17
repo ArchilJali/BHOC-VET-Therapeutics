@@ -397,11 +397,11 @@ for(const image of initiativeImages){
   if(!registeredInitiativeAssets.has(image.src))throw new Error('Displayed Initiative image is missing from the provenance register: '+image.src);
 }
 const sitemapUrls=[
-  {path:'',images:imageEntries},
-  ...pages.map(page=>({path:page.slug+'.html',images:page.image?[page.image]:[],video:page.video})),
+  {path:'',images:imageEntries,lastmod:site.updated},
+  ...pages.map(page=>({path:page.slug+'.html',images:page.image?[page.image]:[],video:page.video,lastmod:page.dateModified||page.datePublished})),
   {path:'initiative/',images:initiativeImages},
   {path:'initiative/stories.html',images:storiesData.cards.map(card=>card.image)},
-  ...initiativeStories.map(story=>({path:'initiative/'+story.slug+'.html',images:story.images}))
+  ...initiativeStories.map(story=>({path:'initiative/'+story.slug+'.html',images:story.images,lastmod:story.dateModified||story.datePublished}))
 ];
 // Include the local images actually rendered on each page, including News cards
 // and the current veterinary opening image, alongside the retained image lists.
@@ -420,8 +420,9 @@ for(const entry of sitemapUrls){
   }
   entry.images=[...images.values()];
 }
-await write('sitemap.xml',`<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">${sitemapUrls.map(entry=>`<url><loc>${absolute(entry.path)}</loc><lastmod>${site.updated}</lastmod>${entry.images.map(image=>`<image:image><image:loc>${absolute(image.src)}</image:loc></image:image>`).join('')}${entry.video?`<video:video><video:thumbnail_loc>${esc(absolute(entry.video.poster))}</video:thumbnail_loc><video:title>${esc(entry.video.name)}</video:title><video:description>${esc(entry.video.description)}</video:description><video:content_loc>${esc(entry.video.contentUrl)}</video:content_loc><video:duration>${entry.video.durationSeconds}</video:duration><video:publication_date>${esc(entry.video.uploadDate)}</video:publication_date></video:video>`:''}</url>`).join('')}</urlset>\n`);
-await write('robots.txt',`User-agent: *\nAllow: /\nSitemap: ${absolute('sitemap.xml')}\n`);
+await write('sitemap.xml',`<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1" xmlns:video="http://www.google.com/schemas/sitemap-video/1.1">${sitemapUrls.map(entry=>`<url><loc>${absolute(entry.path)}</loc>${/^\d{4}-\d{2}-\d{2}$/.test(entry.lastmod||'')?`<lastmod>${entry.lastmod}</lastmod>`:''}${entry.images.map(image=>`<image:image><image:loc>${absolute(image.src)}</image:loc></image:image>`).join('')}${entry.video?`<video:video><video:thumbnail_loc>${esc(absolute(entry.video.poster))}</video:thumbnail_loc><video:title>${esc(entry.video.name)}</video:title><video:description>${esc(entry.video.description)}</video:description><video:content_loc>${esc(entry.video.contentUrl)}</video:content_loc><video:duration>${entry.video.durationSeconds}</video:duration><video:publication_date>${esc(entry.video.uploadDate)}</video:publication_date></video:video>`:''}</url>`).join('')}</urlset>\n`);
+await write('robots.txt',`User-agent: *\nAllow: /\n\nUser-agent: OAI-SearchBot\nAllow: /\n\nSitemap: ${absolute('sitemap.xml')}\n`);
+await write('llms.txt',await read('content/llms.txt'));
 await write('CNAME',new URL(site.canonical).hostname+'\n');
 await write('.nojekyll','');
 await write('404.html',await read('404.html'));
