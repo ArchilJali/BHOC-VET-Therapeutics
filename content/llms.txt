@@ -1,0 +1,13 @@
+# BHOC Veterinary
+
+> Veterinary transfusion medicine, comparative oxygen physiology and BHOC research.
+
+This site provides scientific and educational research information. BHOC development concepts are investigational; research evidence and historical product findings do not establish approval, safety or efficacy of BHOC.
+
+## Research and evidence
+
+- [Veterinary research topics](https://bhocvet.com/topics.html)
+- [Veterinary transfusion and oxygen delivery evidence](https://bhocvet.com/science.html)
+- [Canine blood transfusion and donor access](https://bhocvet.com/canine-blood-transfusion.html)
+- [Veterinary donor blood costs and access](https://bhocvet.com/veterinary-donor-blood-costs-and-access.html)
+- [Species and Biodiversity Protection Initiative](https://bhocvet.com/initiative/)

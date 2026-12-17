@@ -12,7 +12,7 @@
         "Every species is different.",
         "The need for oxygen is universal."
       ],
-      "description": "BHOC is developing a next-generation oxygen-delivery platform for veterinary medicine, including companion, wildlife, exotic and endangered species.",
+      "description": "BHOC is developing an oxygen-delivery research platform for companion animals, wildlife and endangered species.",
       "action": {
         "href": "science.html#foundation",
         "label": "Discover the Science"
@@ -30,8 +30,8 @@
         "height": 730
       },
       "benefits": [
-        "Designed to reduce dependence on red-cell blood-group matching.",
-        "Target profile includes 3+ year room-temperature shelf life."
+        "Research focus: oxygen delivery and red-cell function.",
+        "Species-specific compatibility and safety require evidence."
       ],
       "closing": "Development objectives. Product- and species-specific evidence is required."
     },
@@ -40,10 +40,10 @@
       "label": "Sumatran tiger",
       "eyebrow": "The Science Bridge",
       "heading": [
-        "Every species is different.",
-        "The need for oxygen is universal."
+        "Wildlife transfusion medicine.",
+        "Donor access is species-specific."
       ],
-      "description": "BHOC is developing a next-generation oxygen-delivery platform for veterinary medicine, including companion, wildlife, exotic and endangered species.",
+      "description": "Research in wildlife medicine must distinguish the availability of compatible donor blood from the oxygen-delivery properties of candidate alternatives.",
       "action": {
         "href": "science.html#foundation",
         "label": "Discover the Science"
@@ -76,8 +76,8 @@
         "height": 730
       },
       "benefits": [
-        "Designed to reduce dependence on red-cell blood-group matching.",
-        "Target profile includes 3+ year room-temperature shelf life."
+        "Explore donor availability and blood compatibility.",
+        "Product dosing and safety require independent evidence."
       ],
       "closing": "Development objectives. Product- and species-specific evidence is required."
     },
@@ -86,10 +86,10 @@
       "label": "Marine turtle",
       "eyebrow": "The Science Bridge",
       "heading": [
-        "Every species is different.",
-        "The need for oxygen is universal."
+        "Comparative oxygen physiology.",
+        "Physiology differs across species."
       ],
-      "description": "BHOC is developing a next-generation oxygen-delivery platform for veterinary medicine, including companion, wildlife, exotic and endangered species.",
+      "description": "Reptiles and mammals offer different contexts for studying oxygen transport, hemoglobin affinity and tissue oxygenation.",
       "action": {
         "href": "science.html#foundation",
         "label": "Discover the Science"
@@ -122,8 +122,8 @@
         "height": 730
       },
       "benefits": [
-        "Designed to reduce dependence on red-cell blood-group matching.",
-        "Target profile includes 3+ year room-temperature shelf life."
+        "Research focus: comparative oxygen transport.",
+        "Cross-species performance cannot be assumed."
       ],
       "closing": "Development objectives. Product- and species-specific evidence is required."
     },
@@ -132,10 +132,10 @@
       "label": "African elephant",
       "eyebrow": "The Science Bridge",
       "heading": [
-        "Every species is different.",
-        "The need for oxygen is universal."
+        "Veterinary oxygen delivery.",
+        "From emergency care to conservation."
       ],
-      "description": "BHOC is developing a next-generation oxygen-delivery platform for veterinary medicine, including companion, wildlife, exotic and endangered species.",
+      "description": "Veterinary emergency medicine and conservation research raise questions about donor-blood logistics, oxygen support and evidence across species.",
       "action": {
         "href": "science.html#foundation",
         "label": "Discover the Science"
@@ -164,8 +164,8 @@
         "height": 730
       },
       "benefits": [
-        "Designed to reduce dependence on red-cell blood-group matching.",
-        "Target profile includes 3+ year room-temperature shelf life."
+        "Research focus: donor access and storage.",
+        "BHOC shelf-life goals require formulation-specific validation."
       ],
       "closing": "Development objectives. Product- and species-specific evidence is required."
     }
