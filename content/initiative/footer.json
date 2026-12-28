@@ -103,6 +103,10 @@
           "label": "YouTube @BHOCTherapeutics",
           "href": "https://www.youtube.com/@BHOCTherapeutics",
           "icon": "youtube"
+        },
+        {
+          "label": "Site map",
+          "href": "../site-map.html"
         }
       ]
     }

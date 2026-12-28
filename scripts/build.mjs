@@ -332,7 +332,12 @@ documents.set('index.html',`<!doctype html><html lang="${esc(site.language)}">${
 
 for(const page of pages){
   const {default:renderPage}=await import('../src/pages/'+page.slug+'.mjs');
-  const pageMain=page.slug==='science'?renderPage(page,renderScienceBlock(scienceData)):renderPage(page);
+  const mapSections=page.slug==='site-map' ? [
+    {title:'Main pages',items:[{href:'./',title:site.name,description:site.description},...pages.filter(p=>p.schemaType!=='Article'&&!p.video&&p.slug!=='site-map').map(p=>({href:p.slug+'.html',title:p.heading||p.navLabel,description:p.description}))]},
+    {title:'Research, cases and videos',items:pages.filter(p=>p.schemaType==='Article'||p.video).map(p=>({href:p.slug+'.html',title:p.heading||p.navLabel,description:p.description}))},
+    {title:'Species & Biodiversity Protection Initiative',items:[{href:'./initiative/',title:initiativeSite.name||'BHOC Initiative',description:initiativeSite.description},{href:'./initiative/stories.html',title:initiativeStoriesIndex.title,description:initiativeStoriesIndex.description},...initiativeStories.map(story=>({href:'./initiative/'+story.slug+'.html',title:story.title,description:story.description}))]}
+  ] : null;
+  const pageMain=page.slug==='science'?renderPage(page,renderScienceBlock(scienceData)):mapSections?renderPage(page,mapSections):renderPage(page);
   const routeGuard=page.slug==='initiative'?initiativeSlashRedirect:'';
   documents.set(page.slug+'.html',`<!doctype html><html lang="${esc(site.language)}">${renderHead(page,page.slug+'.html').replace('</head>',routeGuard+'</head>')}<body data-page="${esc(page.slug)}"><a class="skip-link" href="#main">Skip to content</a>${await read('src/icons.html')}<div class="site-shell">${renderHeader(page.navActive||page.slug+'.html')}${renderPageRoute(page.navLabel,false,page.breadcrumbs)}${pageMain}${renderFooter()}</div>${commonEnd}</body></html>\n`);
 }
