@@ -12,7 +12,7 @@
   "description": "Published cat donor-blood prices in the U.S. and Dubai, veterinary blood availability and BHOC's work in Precision Oxygen Therapeutics.",
   "schemaType": "Article",
   "datePublished": "2026-11-01",
-  "dateModified": "2026-12-18",
+  "dateModified": "2026-12-28",
   "dateLabel": "1 November 2026",
   "articleSection": "Veterinary blood availability",
   "authorName": "Archil Jaliashvili",
@@ -218,6 +218,10 @@
     {
       "label": "Back to Veterinary News",
       "href": "news.html"
+    },
+    {
+      "label": "Archil Jaliashvili’s precision oxygenation research",
+      "href": "https://bhoctherapeutics.com/bhoc/#archil-jaliashvili-research"
     }
   ]
 }

@@ -7,7 +7,7 @@
   "schemaType": "Article",
   "articleSection": "Veterinary News",
   "datePublished": "2026-11-16",
-  "dateModified": "2026-11-16",
+  "dateModified": "2026-12-28",
   "dateLabel": "16 Nov 2026",
   "authorName": "Archil Jaliashvili",
   "eyebrow": "BHOC Veterinary · Education in Georgia",
@@ -83,6 +83,10 @@
     {
       "label": "Back to Veterinary News",
       "href": "news.html"
+    },
+    {
+      "label": "Archil Jaliashvili’s precision oxygenation research",
+      "href": "https://bhoctherapeutics.com/bhoc/#archil-jaliashvili-research"
     }
   ],
   "referenceGroups": [],
