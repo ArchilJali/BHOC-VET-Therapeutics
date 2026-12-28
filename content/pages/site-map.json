@@ -1,0 +1,25 @@
+{
+  "slug": "site-map",
+  "navLabel": "Site map",
+  "title": "Site Map & Website Search | BHOC Veterinary",
+  "description": "Browse all BHOC Veterinary research, clinical cases, news, species and conservation pages. Search the website and access the scientific evidence library.",
+  "schemaType": "CollectionPage",
+  "seo": {
+    "primaryKeyword": "BHOC Veterinary site map",
+    "secondaryKeywords": [
+      "veterinary oxygen delivery",
+      "veterinary research",
+      "animal health",
+      "veterinary blood transfusion"
+    ],
+    "supportingTerms": [
+      "species conservation",
+      "research publications",
+      "clinical cases",
+      "scientific evidence"
+    ]
+  },
+  "heading": "Site map",
+  "datePublished": "2026-12-28",
+  "dateModified": "2026-12-28"
+}

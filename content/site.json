@@ -240,6 +240,10 @@
           {
             "label": "Privacy Notice",
             "href": "https://bhoctherapeutics.com/privacy/"
+          },
+          {
+            "label": "Site map",
+            "href": "site-map.html"
           }
         ]
       }

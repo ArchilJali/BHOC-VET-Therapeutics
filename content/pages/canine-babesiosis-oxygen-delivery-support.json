@@ -1,8 +1,8 @@
 {
   "slug": "canine-babesiosis-oxygen-delivery-support",
   "navLabel": "Canine Babesiosis Case",
-  "title": "Canine Babesiosis: Oxygen-Delivery Support During a Critical Treatment Window | BHOC Veterinary",
-  "description": "Shepherd-dog babesiosis case: CBC on 5 February 2024 before BHOC and 7 February 2024 after two administrations, with the corrected hematology timeline and case infographic.",
+  "title": "Canine Babesiosis and Oxygen Delivery Support | BHOC Vet",
+  "description": "Shepherd-dog babesiosis case: compare CBC before BHOC on 5 February 2024 and after two administrations on 7 February, with the case infographic.",
   "heading": "Canine Babesiosis: Supporting Oxygen Delivery During the Critical Treatment Window",
   "lead": "A retrospective veterinary R&D case involving a critically ill shepherd dog with babesiosis-associated severe anemia and no donor blood available. The corrected timeline compares 5 February 2024 before BHOC with 7 February 2024 after two administrations.",
   "casePeriod": "5 February 2024: CBC before BHOC. 7 February 2024: follow-up CBC after two BHOC administrations approximately 14 hours apart. The follow-up was on the third calendar day of this sequence.",
@@ -74,17 +74,43 @@
       "7 Feb 2024: after two BHOC administrations"
     ],
     "rows": [
-      ["HGB", "43 g/L", "85 g/L"],
-      ["RBC", "1.59 ×10¹²/L", "3.7 ×10¹²/L"],
-      ["HCT", "10.6%", "23.9%"]
+      [
+        "HGB",
+        "43 g/L",
+        "85 g/L"
+      ],
+      [
+        "RBC",
+        "1.59 ×10¹²/L",
+        "3.7 ×10¹²/L"
+      ],
+      [
+        "HCT",
+        "10.6%",
+        "23.9%"
+      ]
     ],
     "note": "Values are transcribed from the supplied laboratory records. The before-and-after chronology was clarified by the case author. The increase in red-cell indices is an observation, not proof of a product-specific erythropoietic effect."
   },
   "newsSummary": "A shepherd-dog babesiosis case compares CBC before BHOC on 5 Feb 2024 with follow-up on 7 Feb 2024 after two administrations. HGB rose from 43 to 85 g/L, RBC from 1.59 to 3.7 ×10¹²/L and HCT from 10.6% to 23.9%. The case infographic shows the corrected timeline; possible erythropoietic effects remain a research hypothesis.",
   "seo": {
     "primaryKeyword": "canine babesiosis oxygen delivery",
-    "secondaryKeywords": ["dog babesiosis severe anemia", "veterinary oxygen carrier babesiosis", "oxygen-delivery support dog"],
-    "supportingTerms": ["Babesia rossi", "canine anemia", "HGB HCT RBC", "hemoglobin oxygen carrier", "donor blood unavailable", "veterinary critical care", "Precision Oxygen Therapeutics", "before and after BHOC", "erythropoiesis research hypothesis"]
+    "secondaryKeywords": [
+      "dog babesiosis severe anemia",
+      "veterinary oxygen carrier babesiosis",
+      "oxygen-delivery support dog"
+    ],
+    "supportingTerms": [
+      "Babesia rossi",
+      "canine anemia",
+      "HGB HCT RBC",
+      "hemoglobin oxygen carrier",
+      "donor blood unavailable",
+      "veterinary critical care",
+      "Precision Oxygen Therapeutics",
+      "before and after BHOC",
+      "erythropoiesis research hypothesis"
+    ]
   },
   "sourceLink": {
     "label": "Zambelli & Leisewitz 2009 · PMID 19691591",
@@ -95,7 +121,10 @@
       "label": "View this shepherd-dog babesiosis case on Facebook",
       "href": "https://www.facebook.com/permalink.php?story_fbid=pfbid02yos2ggA6zSY8oSTG9B5mPT5KjtyqMDpYoyeaZiL8hMi6AXhQ5BpcCxoybrVmJ4J5l&id=61596165279693"
     },
-    {"label": "Back to Veterinary News", "href": "news.html"}
+    {
+      "label": "Back to Veterinary News",
+      "href": "news.html"
+    }
   ],
   "contextHeading": "Case source and interpretation",
   "context": [
@@ -105,8 +134,14 @@
     "The supplied case photographs and laboratory records were provided by Archil Jaliashvili. The infographic illustrates the reported chronology and values; it is separate from the original laboratory records."
   ],
   "actions": [
-    {"label": "Explore veterinary oxygen delivery science", "href": "science.html"},
-    {"label": "Contact BHOC Veterinary", "href": "contact.html"}
+    {
+      "label": "Explore veterinary oxygen delivery science",
+      "href": "science.html"
+    },
+    {
+      "label": "Contact BHOC Veterinary",
+      "href": "contact.html"
+    }
   ],
   "gallery": [
     {

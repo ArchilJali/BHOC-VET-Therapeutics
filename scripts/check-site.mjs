@@ -23,6 +23,7 @@ const expectedPages=[
   'related-information.html',
   'news.html',
   'site-updates.html',
+  'site-map.html',
   'feline-blood-transfusion-compatibility.html',
   'contact.html'
 ];
@@ -35,6 +36,7 @@ const expectedSchemaTypes={
   'related-information.html':'CollectionPage',
   'news.html':'CollectionPage',
   'site-updates.html':'CollectionPage',
+  'site-map.html':'CollectionPage',
   'feline-blood-transfusion-compatibility.html':'Article',
   'contact.html':'ContactPage'
 };
@@ -289,4 +291,11 @@ for(const absolute of generatedHtml){
   }
 }
 
+const directoryHtml=await fs.readFile(path.join(out,'site-map.html'),'utf8');
+const directoryMain=directoryHtml.match(/<main\b[\s\S]*?<\/main>/)?.[0]||'';
+const listedUrls=new Set([...sitemap.matchAll(/<loc>(https:\/\/bhocvet\.com\/[^<]*)<\/loc>/g)].map(m=>m[1]));
+listedUrls.delete('https://bhocvet.com/site-map.html');
+const directoryUrls=new Set([...directoryMain.matchAll(/href="([^"]+)"/g)].map(m=>new URL(m[1],'https://bhocvet.com/site-map.html').href));
+for(const url of listedUrls)assert.ok(directoryUrls.has(url),'Site map lists '+url);
+assert.ok(searchEntries.some(e=>e.href==='site-map.html'),'Search includes the visual directory');
 console.log(`Passed: ${expectedPages.length} indexed BHOC Veterinary pages, Initiative, migration redirects, ${generatedHtml.length} Yandex-blocked HTML files, schema, links, sitemap and retired-Evidence cleanup.`);
