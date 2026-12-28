@@ -3089,6 +3089,18 @@ h2 {
 
 .footer-inline-facebook{color:#1877f2}
 
+/* Constrain intrinsic footer link widths on small screens without clipping. */
+@media (max-width: 600px) {
+  .site-footer .footer-main, .site-footer .footer-directory, .site-footer .footer-group,
+  .site-footer .footer-brand, .site-footer .footer-brand div, .site-footer .footer-action-row,
+  .site-footer .footer-bottom, .site-footer .footer-bottom-meta { min-width: 0; max-width: 100%; }
+  .site-footer .footer-directory { grid-template-columns: repeat(2,minmax(0,1fr)); }
+  .site-footer .footer-group a, .site-footer .footer-bottom span, .site-footer .footer-brand strong { overflow-wrap: anywhere; }
+  .site-footer .footer-button { min-width:0; max-width:100%; white-space:normal; }
+  .site-footer .protected-content p { min-width:0; flex:1 1 0; overflow-wrap:anywhere; }
+  .site-footer .protected-content-open { max-width:100%; margin-left:0; white-space:normal; }
+}
+
 /* Illustrated animal-welfare story. Scoped to this article. */
 .cat-cities-story .story-page-hero{padding:38px 0 34px}
 .cat-cities-story .story-page-hero h1{max-width:1000px;font-size:clamp(2.1rem,4.8vw,4.1rem);line-height:1.1}

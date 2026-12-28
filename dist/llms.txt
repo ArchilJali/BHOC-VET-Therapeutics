@@ -11,3 +11,10 @@ This site provides scientific and educational research information. BHOC develop
 - [Canine blood transfusion and donor access](https://bhocvet.com/canine-blood-transfusion.html)
 - [Veterinary donor blood costs and access](https://bhocvet.com/veterinary-donor-blood-costs-and-access.html)
 - [Species and Biodiversity Protection Initiative](https://bhocvet.com/initiative/)
+
+## Navigation and connected research
+
+- [Site map and website search](https://bhocvet.com/site-map.html)
+- [Shared BHOC Scientific Evidence Library](https://bhoctherapeutics.com/evidence/library/)
+- [Search veterinary publications](https://bhoctherapeutics.com/evidence/library/veterinary/Vet-search.html)
+- [Organ perfusion and oxygen delivery research](https://bhoctransplant.com/science.html)

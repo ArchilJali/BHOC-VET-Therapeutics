@@ -1882,6 +1882,9 @@ body[data-page="home"] .page-route { display: none; }
 .topic-hero-figure figcaption{max-width:520px;margin-top:9px;color:#536776;font:13px/1.6 Arial,sans-serif}
 @media(max-width:600px){.topic-hero-figure{margin:20px 0 24px}.topic-hero-figure .topic-hero-image{max-width:100%}}
 
+/* Accessible native directory in the existing veterinary page layout. */
+.site-map-page .site-map-group{margin:28px 0}.site-map-group ul{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:12px;list-style:none;padding:0;margin:14px 0}.site-map-group li{min-width:0;border:1px solid var(--line);border-radius:10px;padding:16px;background:#fff;overflow-wrap:anywhere}.site-map-group a{font-weight:700;color:var(--ink)}.site-map-group p{font-size:14px;line-height:1.45;margin:6px 0 0;color:var(--muted)}.site-map-page .inline-actions{margin:14px 0 30px;flex-wrap:wrap}
+
 dialog {
   width: min(680px, calc(100vw - 36px));
   max-height: calc(100dvh - 48px);
