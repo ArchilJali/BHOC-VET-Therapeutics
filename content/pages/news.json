@@ -99,7 +99,7 @@
   "eyebrow": "BHOC Initiative · Global Intelligence",
   "heading": "Wildlife & Species Conservation Intelligence.",
   "lead": "Tracking the people, science, funding and programs working to protect wildlife, restore endangered species and strengthen conservation medicine worldwide.",
-  "updated": "2026-11-25",
+  "updated": "2026-12-29",
   "seoContext": {
     "eyebrow": "BHOC Veterinary context",
     "heading": "Animal-health intelligence, separate from product claims.",
@@ -117,6 +117,36 @@
   },
   "feedNote": "BHOC Initiative Scout applies a high publication threshold and screens every candidate for duplication. New items are added only for exceptional rescue or recovery outcomes, globally significant conservation initiatives, substantive veterinary evidence milestones or other material developments; routine news is excluded.",
   "stories": [
+    {
+      "id": "geobiopharm-srca-animal-health-research-memorandum",
+      "date": "2026-12-29",
+      "dateLabel": "29 Dec 2026",
+      "region": "Georgia · Tbilisi",
+      "category": "Scientific cooperation · Animal Health",
+      "article": true,
+      "title": "GeoBioPharm and Georgia’s SRCA sign memorandum on animal health research",
+      "text": "GeoBioPharm LLC and Georgia’s Scientific-Research Center of Agriculture signed a memorandum to advance animal health biotechnology, joint scientific research and international cooperation.",
+      "sourceName": "Scientific-Research Center of Agriculture (SRCA) · GeoBioPharm LLC",
+      "link": {
+        "label": "Read the announcement",
+        "href": "geobiopharm-srca-animal-health-research-memorandum.html"
+      },
+      "contextLink": {
+        "label": "Official SRCA announcement and photographs",
+        "href": "https://www.facebook.com/srca.geo/posts/pfbid02npDJLg4GBC2UnyfB8rbJmxhiX1RnTgWBphgLS7dgTjQ12eLDaJWyP6Bqzpm9CwZJl"
+      },
+      "keywords": [
+        "Animal Health",
+        "GeoBioPharm LLC",
+        "Scientific-Research Center of Agriculture",
+        "SRCA",
+        "Georgia",
+        "animal health biotechnology",
+        "international scientific cooperation",
+        "Precision Oxygen Therapeutics",
+        "BHOC Veterinary"
+      ]
+    },
     {
       "id": "clementi-first-electronic-veterinary-submission",
       "date": "2026-11-25",
@@ -2308,5 +2338,5 @@
     "text": "A short dated record of BHOC Veterinary site and knowledge additions.",
     "href": "https://bhocvet.com/site-updates.html"
   },
-  "dateModified": "2026-11-25"
+  "dateModified": "2026-12-29"
 }
