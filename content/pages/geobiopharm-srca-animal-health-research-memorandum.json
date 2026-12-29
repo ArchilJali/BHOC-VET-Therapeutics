@@ -2,20 +2,20 @@
   "slug": "geobiopharm-srca-animal-health-research-memorandum",
   "navLabel": "GeoBioPharm–SRCA memorandum",
   "navActive": "news.html",
-  "title": "GeoBioPharm and SRCA: Animal Health Research | BHOC Veterinary",
-  "description": "GeoBioPharm LLC and Georgia’s Scientific-Research Center of Agriculture signed a memorandum to advance animal health biotechnology research and international scientific cooperation.",
+  "title": "Georgia’s Agricultural Research Center and GeoBioPharm | Animal Health",
+  "description": "The Scientific-Research Center of Agriculture (SRCA), part of Georgia’s Ministry of Environmental Protection and Agriculture, has signed a memorandum with GeoBioPharm LLC to advance biotechnology research in Animal Health.",
   "schemaType": "Article",
   "articleSection": "Scientific cooperation",
   "datePublished": "2026-12-29",
-  "dateModified": "2026-12-29",
+  "dateModified": "2026-12-30",
   "dateLabel": "29 Dec 2026",
-  "heading": "GeoBioPharm and Georgia’s SRCA sign memorandum on animal health research",
-  "eyebrow": "Scientific cooperation · Animal Health · Georgia",
-  "lead": "We are pleased to announce a new framework for scientific cooperation between GeoBioPharm LLC and Georgia’s Scientific-Research Center of Agriculture (SRCA).",
+  "heading": "Georgia’s Scientific-Research Center of Agriculture and GeoBioPharm sign Animal Health memorandum",
+  "eyebrow": "Georgia · Ministry of Environmental Protection and Agriculture",
+  "lead": "The Scientific-Research Center of Agriculture (SRCA), part of Georgia’s Ministry of Environmental Protection and Agriculture, has signed a memorandum with GeoBioPharm LLC to advance biotechnology research in Animal Health.",
   "paragraphs": [
-    "In December 2026, Levan Ujmajuridze, Director of the Scientific-Research Center of Agriculture under the Ministry of Environmental Protection and Agriculture of Georgia, and Archil Jaliashvili, Director of GeoBioPharm LLC, signed a memorandum of cooperation. SRCA announced the agreement on 29 December 2026.",
-    "The memorandum aims to promote innovative biotechnology in animal health, advance modern scientific research and strengthen international cooperation. It provides a framework for joint research projects, research capacity development, international expert involvement, knowledge and experience exchange, and the preparation of joint grant proposals and scientific publications.",
-    "For BHOC Veterinary, this is an important step in developing scientific partnerships and building research capacity in Georgia. We look forward to working together on research in animal health and exploring new directions in Precision Oxygen Therapeutics."
+    "SRCA Director Levan Ujmajuridze and GeoBioPharm LLC Director Archil Jaliashvili signed the memorandum in December 2026. The Center announced the agreement on 29 December.",
+    "Our collaboration will focus on innovative biotechnologies in animal health, joint scientific research and international cooperation. It also provides a framework for joint grant proposals and scientific publications.",
+    "We look forward to advancing our joint research initiatives in 2027."
   ],
   "breadcrumbs": [
     {
@@ -31,7 +31,6 @@
     "label": "View the original photograph of the memorandum signing",
     "href": "https://www.facebook.com/photo/?fbid=1515453227430766&set=pcb.1515454467430642"
   },
-  "photoCaption": "Photograph published by SRCA: Levan Ujmajuridze and Archil Jaliashvili sign the memorandum of cooperation.",
   "relatedLinks": [
     {
       "label": "BHOC Veterinary Science",
@@ -74,5 +73,21 @@
       "Precision Oxygen Therapeutics",
       "BHOC Veterinary"
     ]
-  }
+  },
+  "photos": [
+    {
+      "src": "assets/srca-geobiopharm-signing.webp",
+      "width": 1024,
+      "height": 768,
+      "alt": "Levan Ujmajuridze (left) and Archil Jaliashvili (right) sign the memorandum at a table with the SRCA and Georgian flags.",
+      "caption": "Levan Ujmajuridze, Director of SRCA (left), and Archil Jaliashvili, Director of GeoBioPharm LLC. Photo courtesy of SRCA."
+    },
+    {
+      "src": "assets/srca-geobiopharm-exchange.webp",
+      "width": 1080,
+      "height": 1080,
+      "alt": "Levan Ujmajuridze and Archil Jaliashvili exchange signed copies of the memorandum.",
+      "caption": "The two directors exchange signed copies of the memorandum. Photo courtesy of SRCA."
+    }
+  ]
 }

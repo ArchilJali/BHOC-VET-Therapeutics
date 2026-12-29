@@ -99,7 +99,7 @@
   "eyebrow": "BHOC Initiative · Global Intelligence",
   "heading": "Wildlife & Species Conservation Intelligence.",
   "lead": "Tracking the people, science, funding and programs working to protect wildlife, restore endangered species and strengthen conservation medicine worldwide.",
-  "updated": "2026-12-29",
+  "updated": "2026-12-30",
   "seoContext": {
     "eyebrow": "BHOC Veterinary context",
     "heading": "Animal-health intelligence, separate from product claims.",
@@ -124,8 +124,8 @@
       "region": "Georgia · Tbilisi",
       "category": "Scientific cooperation · Animal Health",
       "article": true,
-      "title": "GeoBioPharm and Georgia’s SRCA sign memorandum on animal health research",
-      "text": "GeoBioPharm LLC and Georgia’s Scientific-Research Center of Agriculture signed a memorandum to advance animal health biotechnology, joint scientific research and international cooperation.",
+      "title": "Georgia’s Scientific-Research Center of Agriculture and GeoBioPharm sign Animal Health memorandum",
+      "text": "The Scientific-Research Center of Agriculture (SRCA), part of Georgia’s Ministry of Environmental Protection and Agriculture, has signed a memorandum with GeoBioPharm LLC to advance biotechnology research in Animal Health.",
       "sourceName": "Scientific-Research Center of Agriculture (SRCA) · GeoBioPharm LLC",
       "link": {
         "label": "Read the announcement",
@@ -2338,5 +2338,5 @@
     "text": "A short dated record of BHOC Veterinary site and knowledge additions.",
     "href": "https://bhocvet.com/site-updates.html"
   },
-  "dateModified": "2026-12-29"
+  "dateModified": "2026-12-30"
 }
