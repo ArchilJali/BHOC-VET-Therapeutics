@@ -145,7 +145,18 @@
         "international scientific cooperation",
         "Precision Oxygen Therapeutics",
         "BHOC Veterinary"
-      ]
+      ],
+      "image": {
+        "url": "assets/srca-geobiopharm-signing.webp",
+        "displayUrl": "assets/srca-geobiopharm-signing.webp",
+        "alt": "Levan Ujmajuridze (left) and Archil Jaliashvili (right) sign the memorandum at a table with the SRCA and Georgian flags.",
+        "width": 1024,
+        "height": 768
+      },
+      "credit": {
+        "label": "Photo: Scientific-Research Center of Agriculture (SRCA)",
+        "href": "https://www.facebook.com/srca.geo/posts/pfbid02npDJLg4GBC2UnyfB8rbJmxhiX1RnTgWBphgLS7dgTjQ12eLDaJWyP6Bqzpm9CwZJl"
+      }
     },
     {
       "id": "clementi-first-electronic-veterinary-submission",
